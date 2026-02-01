@@ -91,8 +91,8 @@ Follow these steps to run the project locally:
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone <your-repo-url>
-cd artwork-table
+git clone https://github.com/prem1kr/-Artwork-Table-Explorer-React-PrimeReact-.git
+cd -Artwork-Table-Explorer-React-PrimeReact-
 ````
 
 ### 2️⃣ Install Dependencies
