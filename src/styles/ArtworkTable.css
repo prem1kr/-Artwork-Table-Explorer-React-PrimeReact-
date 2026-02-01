@@ -1,0 +1,52 @@
+.table-wrapper {
+  height: 100vh; 
+  display: flex;
+  flex-direction: column;
+  padding: 2px;
+  overflow: hidden;
+}
+
+.table-title {
+  margin-bottom: 10px;
+}
+
+.table-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.table-scroll-area {
+  flex: 1; 
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.checkbox-col {
+  width: 3rem;
+}
+
+.p-datatable th {
+  white-space: nowrap;
+}
+
+
+.fixed-footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: white;
+  border-top: 1px solid #ddd;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 999;
+}
+
+.footer-text {
+  font-size: 14px;
+}
